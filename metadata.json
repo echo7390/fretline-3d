@@ -1,0 +1,6 @@
+{
+  "name": "Fretline 3D",
+  "description": "3D guitar rhythm highway with PSARC chart loader and live microphone pitch detection.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
